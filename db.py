@@ -2,7 +2,8 @@ from pymongo import MongoClient
 from datetime import datetime
 
 # Connect to MongoDB
-client = MongoClient("mongodb+srv://kskrishna955_db_user:Krishna%402630@cluster0.nb7aq0k.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
+
+client = MongoClient(st.secrets["MONGODB_URI"])
 db = client["blood_connect"]
 
 # Collections
