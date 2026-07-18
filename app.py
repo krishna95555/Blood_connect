@@ -731,5 +731,4 @@ elif choice == "Admin Panel":
                      verify_donor(donor.get("_id"))
                      st.success("✅ Verified")
              else:
->>>>>>> 59f94bc79447fd3e090b402f923e6d29a879b369
                  st.success("Already Verified")
