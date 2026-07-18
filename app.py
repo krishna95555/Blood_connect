@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import streamlit as st
 from datetime import date, datetime,timedelta
 import os
@@ -365,7 +364,7 @@ elif choice == "Admin Panel":
                      verify_donor(donor.get("_id"))
                      st.success("✅ Verified")
              else:
-=======
+
 import streamlit as st
 from datetime import date, datetime,timedelta
 import os
